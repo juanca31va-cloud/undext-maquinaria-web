@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>UNDEXT S.A.S. - Modulo de Gestion de Maquinaria</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header>
+    <h1>UNDEXT S.A.S.</h1>
+    <p>Modulo de Gestion de Maquinaria - Componente web (Servlets + JSP)</p>
+</header>
+<main>
+    <nav class="acciones">
+        <a href="maquinaria" class="activo">Ver listado de maquinaria (GET)</a>
+        <a href="registrar.html">Registrar nueva maquinaria (POST)</a>
+    </nav>
+    <div class="tarjeta">
+        <p>
+            Este modulo permite consultar el inventario de maquinaria de la empresa
+            y registrar nuevos equipos. Esta construido con <strong>Servlets</strong>
+            para procesar las peticiones y <strong>JSP</strong> para generar las
+            vistas dinamicas, de acuerdo con el diseno establecido en las evidencias
+            anteriores del proyecto.
+        </p>
+        <ul>
+            <li><strong>GET /maquinaria</strong>: lista toda la maquinaria registrada.
+                Admite un parametro opcional <code>estado</code> para filtrar
+                (por ejemplo: <code>maquinaria?estado=Disponible</code>).</li>
+            <li><strong>POST /maquinaria</strong>: recibe los datos del formulario de
+                registro y agrega una nueva maquina al inventario.</li>
+        </ul>
+    </div>
+</main>
+</body>
+</html>

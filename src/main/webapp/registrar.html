@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registrar Maquinaria - UNDEXT S.A.S.</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header>
+    <h1>UNDEXT S.A.S.</h1>
+    <p>Modulo de Gestion de Maquinaria - Registrar nueva maquinaria</p>
+</header>
+<main>
+    <nav class="acciones">
+        <a href="maquinaria">Ver listado de maquinaria (GET)</a>
+        <a href="registrar.html" class="activo">Registrar nueva maquinaria (POST)</a>
+    </nav>
+
+    <div class="tarjeta">
+        <!--
+            Formulario HTML que envia los datos mediante POST al servlet
+            MaquinariaServlet, mapeado en la URL /maquinaria.
+        -->
+        <form action="maquinaria" method="post">
+            <div class="campo">
+                <label for="tipo">Tipo de maquinaria *</label>
+                <select id="tipo" name="tipo" required>
+                    <option value="">Seleccione...</option>
+                    <option value="Retroexcavadora">Retroexcavadora</option>
+                    <option value="Volqueta">Volqueta</option>
+                    <option value="Compactadora">Compactadora</option>
+                    <option value="Cargador">Cargador</option>
+                    <option value="Motoniveladora">Motoniveladora</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label for="marca">Marca *</label>
+                <input type="text" id="marca" name="marca" placeholder="Ej: Caterpillar" required>
+            </div>
+
+            <div class="campo">
+                <label for="modelo">Modelo *</label>
+                <input type="text" id="modelo" name="modelo" placeholder="Ej: 420F" required>
+            </div>
+
+            <div class="campo">
+                <label for="estado">Estado *</label>
+                <select id="estado" name="estado" required>
+                    <option value="">Seleccione...</option>
+                    <option value="Disponible">Disponible</option>
+                    <option value="En mantenimiento">En mantenimiento</option>
+                    <option value="Fuera de servicio">Fuera de servicio</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label for="fechaRevision">Fecha de ultima revision</label>
+                <input type="date" id="fechaRevision" name="fechaRevision">
+            </div>
+
+            <button type="submit" class="btn">Registrar maquinaria</button>
+        </form>
+    </div>
+</main>
+</body>
+</html>
